@@ -1,0 +1,12 @@
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\bin\Debug\net8.0\InternetShop.ServiceDefaults.deps.json
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\bin\Debug\net8.0\InternetShop.ServiceDefaults.dll
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\bin\Debug\net8.0\InternetShop.ServiceDefaults.pdb
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.AssemblyInfo.cs
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.dll
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\refint\InternetShop.ServiceDefaults.dll
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\InternetShop.ServiceDefaults.pdb
+C:\Users\ilahb\Desktop\sem6\InternetShop\InternetShop.ServiceDefaults\obj\Debug\net8.0\ref\InternetShop.ServiceDefaults.dll
